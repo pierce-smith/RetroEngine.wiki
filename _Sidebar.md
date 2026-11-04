@@ -10,6 +10,7 @@
 * [[Vol. 3: Graphics & RHI]]
 * [[Vol. 4: Physics & Modding]]
 * [[Vol. 5: Deployment & QA]]
+* [[Vol. 6: Scripting & Framework]]
 
 ---
 
